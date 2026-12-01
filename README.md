@@ -26,8 +26,8 @@ Start with [Post 1 — The Roadmap](01-the-roadmap.md). I’ll link each new pos
 | 16 | [Task queues, scheduling, and transactional email](16-task-queues-and-transactional-email.md) |
 | 17 | [Elasticsearch and full-text search](17-elasticsearch-and-full-text-search.md) |
 | 18 | [Error handling](18-error-handling.md) |
-| 19 | Configuration management |
-| 20 | Logging, monitoring, and observability |
+| 19 | [Configuration management](19-configuration-management.md) |
+| 20 | [Logging, monitoring, and observability](20-logging-monitoring-and-observability.md) |
 | 21 | Graceful shutdown |
 | 22 | Backend security |
 | 23 | Scaling and performance |

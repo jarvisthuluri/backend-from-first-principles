@@ -127,4 +127,4 @@ These checks give each recovery path a concrete meaning. The customer gets an ac
 
 This article draws on the lesson’s error categories, recovery strategies, propagation, global handling, health checks, and security discussion. The bookstore timeout scenario, response contract, and failure checks extend that material. [Error Handling and Building Fault Tolerant Systems](https://www.youtube.com/watch?v=8NaM_9aKS24)
 
-[Previous — Elasticsearch and Full-Text Search](17-elasticsearch-and-full-text-search.md) · [Series index](README.md) · Next planned topic — Configuration Management
+[Previous — Elasticsearch and Full-Text Search](17-elasticsearch-and-full-text-search.md) · [Series index](README.md) · [Next — Configuration Management](19-configuration-management.md)
