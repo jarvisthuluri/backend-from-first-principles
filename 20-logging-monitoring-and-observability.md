@@ -126,4 +126,4 @@ Send a known test request and confirm the route metric, structured event, and tr
 
 This article develops the lesson’s log levels, structured logging, telemetry signals, instrumentation, and request walkthrough. The bookstore measurements, slow-checkout investigation, sampling, and alert examples extend those ideas. [Logging, Monitoring and Observability](https://www.youtube.com/watch?v=5PEuwgLOQQM)
 
-[Previous — Configuration Management](19-configuration-management.md) · [Series index](README.md) · Next planned topic — Graceful Shutdown
+[Previous — Configuration Management](19-configuration-management.md) · [Series index](README.md) · [Next — Graceful Shutdown](21-graceful-shutdown.md)

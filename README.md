@@ -28,8 +28,8 @@ Start with [Post 1 — The Roadmap](01-the-roadmap.md). I’ll link each new pos
 | 18 | [Error handling](18-error-handling.md) |
 | 19 | [Configuration management](19-configuration-management.md) |
 | 20 | [Logging, monitoring, and observability](20-logging-monitoring-and-observability.md) |
-| 21 | Graceful shutdown |
-| 22 | Backend security |
+| 21 | [Graceful shutdown](21-graceful-shutdown.md) |
+| 22 | [Backend security](22-backend-security.md) |
 | 23 | Scaling and performance |
 | 24 | Concurrency and parallelism |
 | 25 | Object storage and large files |
