@@ -120,4 +120,4 @@ Exercise both the HTTP interface and the underlying privileged operation where a
 
 This article develops Sriniously's discussion of injection, password storage, sessions, JWTs, rate limits, authorization, XSS, CSRF, and security configuration. The bookstore access model and external-import example extend that material. The linked OWASP references provide implementation detail for each control. [Backend Security](https://www.youtube.com/watch?v=xB1C1xZZW4k)
 
-[Previous — Graceful Shutdown](21-graceful-shutdown.md) · [Series index](README.md) · Next planned topic — Scaling and Performance
+[Previous — Graceful Shutdown](21-graceful-shutdown.md) · [Series index](README.md) · [Next — Scaling and Performance](23-scaling-and-performance.md)

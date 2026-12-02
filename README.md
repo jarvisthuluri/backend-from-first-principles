@@ -30,9 +30,9 @@ Start with [Post 1 — The Roadmap](01-the-roadmap.md). I’ll link each new pos
 | 20 | [Logging, monitoring, and observability](20-logging-monitoring-and-observability.md) |
 | 21 | [Graceful shutdown](21-graceful-shutdown.md) |
 | 22 | [Backend security](22-backend-security.md) |
-| 23 | Scaling and performance |
-| 24 | Concurrency and parallelism |
-| 25 | Object storage and large files |
+| 23 | [Scaling and performance](23-scaling-and-performance.md) |
+| 24 | [Concurrency and parallelism](24-concurrency-and-parallelism.md) |
+| 25 | [Object storage and large files](25-object-storage-and-large-files.md) |
 | 26 | Real-time backend systems |
 | 27 | Testing and code quality |
 | 28 | The Twelve-Factor App |
