@@ -102,4 +102,4 @@ Exercise interrupted parts, duplicate completion, unauthorized finalization, pos
 
 This article combines both object-storage lessons into the roadmap's large-file entry. Keys, direct uploads, finalization, multipart transfer, downloads, ranges, and lifecycle costs develop those lessons. The bookstore approval and recovery model extends the material. [Object Storage Part 1](https://www.youtube.com/watch?v=Ie0TjKI9cDI), [Part 2](https://www.youtube.com/watch?v=iWrVCxexUWY)
 
-[Previous — Concurrency and Parallelism](24-concurrency-and-parallelism.md) · [Series index](README.md) · Next planned topic — Real-Time Backend Systems
+[Previous — Concurrency and Parallelism](24-concurrency-and-parallelism.md) · [Series index](README.md) · [Next — Real-Time Backend Systems](26-real-time-backend-systems.md)
