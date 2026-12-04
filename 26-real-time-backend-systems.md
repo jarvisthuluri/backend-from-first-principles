@@ -131,4 +131,4 @@ Track commit-to-delivery latency separately from connection uptime. A connected 
 
 This article develops the real-time systems topic from the series' original roadmap using the protocol specifications linked above. Its bookstore design builds on request context, queues, authorization, graceful shutdown, and capacity planning from the preceding posts. [Backend from First Principles roadmap](https://www.youtube.com/watch?v=0Rwb4Xmlcwc)
 
-[Previous — Object Storage and Large Files](25-object-storage-and-large-files.md) · [Series index](README.md) · Next planned topic — Testing and Code Quality
+[Previous — Object Storage and Large Files](25-object-storage-and-large-files.md) · [Series index](README.md) · [Next — Testing and Code Quality](27-testing-and-code-quality.md)
