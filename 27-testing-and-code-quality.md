@@ -124,4 +124,4 @@ The bookstore's test suite can then describe its actual responsibilities, includ
 
 This article develops the testing and code-quality topic from the original roadmap using the tool documentation linked above. The bookstore scenarios build on the series' transaction, authorization, retry, upload, and real-time delivery designs. [Backend from First Principles roadmap](https://www.youtube.com/watch?v=0Rwb4Xmlcwc)
 
-[Previous — Real-Time Backend Systems](26-real-time-backend-systems.md) · [Series index](README.md) · Next planned topic — The Twelve-Factor App
+[Previous — Real-Time Backend Systems](26-real-time-backend-systems.md) · [Series index](README.md) · [Next — The Twelve-Factor App](28-the-twelve-factor-app.md)

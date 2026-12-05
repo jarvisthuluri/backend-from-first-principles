@@ -35,7 +35,7 @@ Start with [Post 1 — The Roadmap](01-the-roadmap.md). I’ll link each new pos
 | 25 | [Object storage and large files](25-object-storage-and-large-files.md) |
 | 26 | [Real-time backend systems](26-real-time-backend-systems.md) |
 | 27 | [Testing and code quality](27-testing-and-code-quality.md) |
-| 28 | The Twelve-Factor App |
+| 28 | [The Twelve-Factor App](28-the-twelve-factor-app.md) |
 | 29 | OpenAPI |
 | 30 | Webhooks |
 | 31 | DevOps for backend engineers |
