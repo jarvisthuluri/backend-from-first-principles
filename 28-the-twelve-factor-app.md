@@ -131,4 +131,5 @@ These checks bring together decisions made across the series. The bookstore can 
 
 This article develops the Twelve-Factor App topic from the original series roadmap. Each factor links to the methodology's own description, and the bookstore examples connect it to configuration, workers, storage, observability, and shutdown from earlier posts. [Backend from First Principles roadmap](https://www.youtube.com/watch?v=0Rwb4Xmlcwc)
 
-[Previous — Testing and Code Quality](27-testing-and-code-quality.md) · [Series index](README.md) · Next planned topic — OpenAPI
+[Previous — Testing and Code Quality](27-testing-and-code-quality.md) · [Series index](README.md) · [Next — OpenAPI](29-openapi.md)
+
