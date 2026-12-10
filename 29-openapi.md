@@ -198,4 +198,5 @@ An accurate contract makes these decisions reviewable before clients discover th
 
 This article develops the OpenAPI topic in the series roadmap using the specification and its official learning materials. It connects earlier posts on HTTP, validation, authorization, errors, and testing. [Backend from First Principles roadmap](https://www.youtube.com/watch?v=0Rwb4Xmlcwc)
 
-[Previous — The Twelve-Factor App](28-the-twelve-factor-app.md) · [Series index](README.md) · Next planned topic — Webhooks
+[Previous — The Twelve-Factor App](28-the-twelve-factor-app.md) · [Series index](README.md) · [Next — Webhooks](30-webhooks.md)
+
