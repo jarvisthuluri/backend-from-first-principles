@@ -4,7 +4,7 @@ I set aside an evening to brush up on HTTP for a backend developer interview. By
 
 We’ll follow the store from its first HTTP request to a service we can test, deploy, and operate. Along the way, two customers will try to buy the last copy, an email will fail at an inconvenient moment, and we’ll find out how much work the **Place order** button has been taking credit for.
 
-Start with [Post 1 — The Roadmap](01-the-roadmap.md). I’ll link each new post in the index below as it goes live.
+Start with [Post 1 — The Roadmap](01-the-roadmap.md). All 31 posts are now published and linked in the index below.
 
 | Post | Topic |
 | --- | --- |
@@ -38,8 +38,9 @@ Start with [Post 1 — The Roadmap](01-the-roadmap.md). I’ll link each new pos
 | 28 | [The Twelve-Factor App](28-the-twelve-factor-app.md) |
 | 29 | [OpenAPI](29-openapi.md) |
 | 30 | [Webhooks](30-webhooks.md) |
-| 31 | DevOps for backend engineers |
+| 31 | [DevOps for backend engineers](31-devops-for-backend-engineers.md) |
 
 The series draws on Sriniously’s [Backend from First Principles playlist](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1). Post numbers follow this editorial roadmap. A post may draw on several lessons, and one lesson may inform several posts.
+
 
 

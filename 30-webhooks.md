@@ -140,4 +140,5 @@ The bookstore can now receive news from another service without assuming the net
 
 This article develops the Webhooks topic from the series roadmap using provider documentation and the bookstore's earlier work on authentication, transactions, jobs, and observability. [Backend from First Principles roadmap](https://www.youtube.com/watch?v=0Rwb4Xmlcwc)
 
-[Previous — OpenAPI](29-openapi.md) · [Series index](README.md) · Next planned topic — DevOps for backend engineers
+[Previous — OpenAPI](29-openapi.md) · [Series index](README.md) · [Next — DevOps for backend engineers](31-devops-for-backend-engineers.md)
+
